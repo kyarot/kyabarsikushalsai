@@ -1,0 +1,39 @@
+.scroll-stack-scroller {
+    position: relative;
+    width: 100%;
+}
+
+.scroll-stack-inner {
+    padding: 5rem 0;
+    position: relative;
+    /* Ensure container is tall enough or just flows naturally */
+}
+
+.scroll-stack-card {
+    position: sticky;
+    /* The magic fix */
+    will-change: transform, filter;
+    transform-origin: top center;
+    backface-visibility: hidden;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+    height: 20rem;
+    width: 100%;
+    margin-bottom: 2rem;
+    /* Spacing between cards when not stuck */
+    padding: 3rem;
+    border-radius: 40px;
+    box-sizing: border-box;
+
+    /* B&W Theme */
+    background: #000;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .scroll-stack-card {
+        padding: 1.5rem;
+        height: auto;
+        min-height: 15rem;
+    }
+}
